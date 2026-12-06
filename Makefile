@@ -11,9 +11,9 @@ website book ebook dict check:
 	$(READER) $@
 
 pdf: book
+	$(OPEN) "build/standard-human-nature.pdf"
 
 open-pdf: pdf
-	$(OPEN) build/standard-human-nature.pdf
 
 serve: website
 	$(PYTHON) -m http.server "$(PORT)" --bind "$(BIND)" --directory dist
